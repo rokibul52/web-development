@@ -1,0 +1,28 @@
+#loading
+{
+    height: 3vmin;
+    width: 3vmin;
+    background-color: transparent;
+    box-shadow: 0 0 10px rgba(0,0,0,0.15);
+    border-radius: 50%;
+    border-top: 3px solid #00E1FF;
+    border-left: 3px solid #8A2BE2;
+    border-right: 3px solid #00E1FF;
+    border-bottom: 3px solid #8A2BE2;
+    animation: spin 0.5s linear infinite;
+}
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+div
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
